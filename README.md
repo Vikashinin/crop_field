@@ -55,34 +55,3 @@ Users can provide input values such as crop, season, state, area, rainfall, fert
 
 The application displays the predicted crop yield and variety information.
 
-## How to Run the Project
-
-1. Clone this repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
-```
-
-2. Install the required libraries:
-
-```bash
-pip install pandas numpy scikit-learn matplotlib seaborn gradio
-```
-
-3. Run the application:
-
-```bash
-python crop_pield.py
-```
-
-4. Open the Gradio link displayed in the terminal.
-
-## Note
-The trained model file `crop_yield_model.pkl` is approximately 194 MB, which exceeds GitHub's 100 MB file size limit.
-
-Therefore, the model file is not uploaded to this GitHub repository. It is safely stored locally on my computer.
-
-To run the application, the trained model file must be available in the project folder.
-
-## Conclusion
-This project demonstrates how Machine Learning can be used in agriculture to predict crop yield using historical agricultural data. It provides a simple interface for making crop yield predictions.
